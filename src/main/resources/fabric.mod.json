@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "modhider",
+  "version": "${version}",
+  "name": "ModHider",
+  "description": "Select mods to hide from Mod Menu, then toggle their visibility with H in the pause menu.",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.modhider.client.ModHiderClient"], "modmenu": ["ru.modhider.client.ModHiderModMenu"] },
+  "mixins": ["modhider.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*", "modmenu": ">=17.0.0" },
+  "authors": ["DOGIIR"], "license": "MIT", "icon": "assets/modhider/icon.png"
+}
