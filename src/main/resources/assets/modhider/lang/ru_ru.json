@@ -1,0 +1,6 @@
+{
+  "key.modhider.toggle":"Переключить скрытие модов", "category.modhider":"ModHider",
+  "message.modhider.enabled":"ModHider: выбранные моды скрыты", "message.modhider.disabled":"ModHider: моды снова отображаются",
+  "screen.modhider.title":"Скрываемые моды", "screen.modhider.hint":"Выбери моды и нажми H в меню паузы",
+  "modmenu.nameTranslation.modhider":"ModHider", "modmenu.descriptionTranslation.modhider":"Выбирай, какие моды отображаются в Mod Menu, и скрывай их клавишей H."
+}
