@@ -1,0 +1,6 @@
+{
+  "key.modhider.toggle":"Toggle hidden mods", "category.modhider":"ModHider",
+  "message.modhider.enabled":"ModHider: selected mods hidden", "message.modhider.disabled":"ModHider: mods visible again",
+  "screen.modhider.title":"Hidden mods", "screen.modhider.hint":"Select mods here, then press H in the pause menu",
+  "modmenu.nameTranslation.modhider":"ModHider", "modmenu.descriptionTranslation.modhider":"Choose which mods are visible in Mod Menu and toggle their visibility with H."
+}
